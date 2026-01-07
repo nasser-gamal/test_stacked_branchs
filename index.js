@@ -1,5 +1,7 @@
 function hello() {
-    console.log('Hello World');
+  console.log("Hello World");
 }
 
-
+function sayBye(name) {
+  console.log(`Good Bye ${name}`);
+}
