@@ -5,3 +5,5 @@ function hello() {
 function sayBye(name) {
   console.log(`Good Bye ${name}`);
 }
+
+console.log(sayBye('John'));
